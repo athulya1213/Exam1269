@@ -1,0 +1,2 @@
+this is devops lab 
+iam implementing week2 git commands
